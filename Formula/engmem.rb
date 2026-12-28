@@ -3,8 +3,8 @@ class Engmem < Formula
 
   desc "Local engineering memory for coding agents"
   homepage "https://github.com/AlejandroKolio/engmem"
-  url "https://files.pythonhosted.org/packages/ac/f8/df04c4d728603258a1d2bcc700dc5ae3c78068831fb8d8caf46b6f009292/engmem-0.5.0.tar.gz"
-  sha256 "5f957d331c8905283a27c36f8397569ed24b3d0af8f620f1ff908ce2f34f214c"
+  url "https://files.pythonhosted.org/packages/18/0a/e48bfb6eef029aa02b18c4859b4c08b53cdb41639b4485442e6af050a58a/engmem-0.6.0.tar.gz"
+  sha256 "194696ed432d9739689385791accabeb53ffa304cef8b92a6f3faf0136abd563"
   license "MIT"
 
   depends_on "libyaml"
